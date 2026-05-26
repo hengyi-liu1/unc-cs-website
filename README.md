@@ -1,17 +1,33 @@
-# Computer Science Experience Labs
+# Room Reservation Feature on UNC CS Website
 
-The Experience Labs' (XL) mission is to accelerate technical experience and build community among undergraduate CS majors at The University of North Carolina at Chapel Hill. The XL's web app, found in production at `csxl.unc.edu`, is backed by this repository.
+Full-stack implementation of a room reservation feature on UNC CS Experience Labs website (CSXL), allowing students to make group reservations for study rooms in the Experience Labs building.
 
-* [Get Started with a Development Environment](docs/get_started.md)
+## Demo Video
 
-## Developer Docs
+[![Short demo video](https://img.youtube.com/vi/36hkrJIKQHo/0.jpg)](https://youtu.be/36hkrJIKQHo)
 
-* [Branch, Pull Request, and Code Review Practices](docs/branches.md)
-* [Database Concerns](docs/database.md)
-* [Authentication, Authorization, and Permissions](docs/auth.md)
-* [Testing Tools](docs/testing.md)
-* [Debugging Tools](docs/debugging.md)
+## Key Features
 
-## Feature Docs
+- Designed frontend user interface using Google Material Design.
+- Implemented back-end reservation and validation logic, fixed compatibility issue with legacy code.
+- Integrated database storage using SQLAlchemy, preserving reservation details, including temporary drafts.
 
-* [Github Integration](docs/github_integration.md)
+## Technical Skills
+
+- Python, TypeScript
+- Angular, FastAPI
+- SQLAlchemy, PostgreSQL
+- Git, Docker
+- Agile Workflow
+
+## Main Content
+
+- [My commit](https://github.com/hengyi-liu1/unc-cs-website/commit/96a6d64248c9433268b967d74da0453688e4bfdd) – The full-stack group room reservation implementation
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/hengyi-liu1/unc-cs-website.git
+   ```
+2. Follow the instructions in [`./docs/get_started.md`](https://github.com/hengyi-liu1/unc-cs-website/blob/group-reservation-feature/docs/get_started.md) to set up this project
